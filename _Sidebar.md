@@ -5,4 +5,5 @@
 4. [Getting started](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Getting-Started)       
    4.1. [Dependencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Getting-Started#dependencias)       
    4.2. [Código Fuente](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Getting-Started#c%C3%B3digo-fuente)     
+   4.3. [Configuración MCC del PIC16F1717](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Configuraci%C3%B3n-MCC-del-PIC16F1717)         
 5. [Simulación](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Simulaci%C3%B3n)     
