@@ -20,7 +20,7 @@ Los componentes requeridos para el el módulo de la electrónica del producto y 
 <a name="item1"></a>
 ## NeoPíxels WS2812
 
-Los LEDs WS2812 son de tipo RGB NeoPixel direccionables individualmente, por lo que cuentan con un circuito lógico integrado para controlar el color de cada LED en la secuencia con un único pin digital. Algunas de sus características son: [1]   
+Los LEDs [WS2812](https://cdn-shop.adafruit.com/datasheets/WS2812.pdf) son de tipo RGB NeoPixel direccionables individualmente, por lo que cuentan con un circuito lógico integrado para controlar el color de cada LED en la secuencia con un único pin digital. Algunas de sus características son:   
 
 * Voltajes de alimentación (Vcc y Vdd): 6.0 a 7.0 V
 * Voltaje de alimentación: 3.5 a 5.3 V   
@@ -38,12 +38,12 @@ Los LEDs WS2812 son de tipo RGB NeoPixel direccionables individualmente, por lo 
 * Corriente color azul: 20 mA       
  
 
-Son LEDs de bajo costo [2], además de un bajo voltaje de conducción, baja potencia y larga vida útil, que lo convierte en un producto de bajo impacto al medio ambiente.  
+Son LEDs de bajo [costo](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16347/11630204?utm_source=FindChips&utm_medium=buyNow), además de un bajo voltaje de conducción, baja potencia y larga vida útil, que lo convierte en un producto de bajo impacto al medio ambiente.  
 
 <img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16347.jpg" alt="drawing" width="200"/>
 
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -52,7 +52,7 @@ Son LEDs de bajo costo [2], además de un bajo voltaje de conducción, baja pote
 
 Fabricante: Microchip      
 Modelo: PIC16F1717   
-Microcontrolador de baja potencia con características: [2]
+[Microcontrolador](https://www.microchip.com/wwwproducts/en/PIC16F1717)  de baja potencia con características:
 * Dispone de tres PWM de 16bits con temporizadores independientes para iluminación LED y periféricos centrales independientes. 
 * Cantidad de pines: 40
 * Voltaje de operación: 1,80 a 5,50 V
@@ -73,7 +73,7 @@ Microcontrolador de baja potencia con características: [2]
 [detallar el tamaño del codigo, espacio en memoria utilizado]
 
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -82,7 +82,6 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
 
 
 ---
@@ -91,7 +90,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -100,7 +99,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -109,7 +108,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -118,7 +117,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -127,7 +126,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -136,7 +135,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -145,7 +144,7 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -154,16 +153,20 @@ Microcontrolador de baja potencia con características: [2]
 
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
 <a name="item12"></a>
 ## Placa PCB
 
+
+[Placa PCB](https://jlcpcb.com/)     
+
+
 <img src="" alt="drawing" width="200"/>
 [Subir](#top)        
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)
+
 
 
 ---
@@ -173,11 +176,11 @@ Microcontrolador de baja potencia con características: [2]
 Fabricante: KYT   
 Modelo: KYT-805   
 
-Adaptador de corriente AC-DC con voltaje de salida de 5V y corriente de salida de 1.5-2A. 
+[Adaptador](https://www.alibaba.com/product-detail/CB-CCC-CE-FCC-KC-Certificated_62322873700.html?spm=a2700.7724857.normal_offer.d_title.639a59a4recUpG) de corriente AC-DC con voltaje de salida de 5V y corriente de salida de 1.5-2A. 
 
 <img src="https://sc04.alicdn.com/kf/H936510f307d746df9bbfa03c4fad8ca6K.jpg" alt="drawing" width="200"/>
 [Subir](#top)              
-[Referencias](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes/_edit#referencias)      
+    
 
 
 
@@ -232,19 +235,8 @@ de montaje en panel a presión y de funcionalidad apagado-mom; con característi
 Se seleccionó este interruptor debido a la duración mecánica y eléctrica que ofrece, siendo un producto que no requeriría de reemplazo a corto o mediano plazo; además de ser de bajo costo de adquisición. 
 
 
-
-
----
-### Referencias
-
-[1] [NeoPíxels](https://cdn-shop.adafruit.com/datasheets/WS2812.pdf)
-[2] [LED (WS2812B) COM-16347 - Digi-Key Electronics](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16347/11630204?utm_source=FindChips&utm_medium=buyNow)
-[3] [Microchip - PIC12F1572](https://www.microchip.com/wwwproducts/en/PIC16F1717)    
-[] [S]()    
+---------------------
 [] [Sensor de temperatura - LM35DMX](https://www.digikey.es/product-detail/en/texas-instruments/LM35DMX-NOPB/LM35DMX-NOPBTR-ND/334900)    
 [] [Interruptor pulsante HP0215AFKP2-S - Digi-Key Electronics](https://www.digikey.com/es/products/detail/nkk-switches/HP0215AFKP2-S/1242036)    
-[] [I]()    
-[] []()   
-[] [Placa PCB](https://jlcpcb.com/)   
-[] [Adaptador de corriente AC-DC](https://www.alibaba.com/product-detail/CB-CCC-CE-FCC-KC-Certificated_62322873700.html?spm=a2700.7724857.normal_offer.d_title.639a59a4recUpG)   
+   
   
