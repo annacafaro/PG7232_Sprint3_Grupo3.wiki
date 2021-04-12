@@ -8,7 +8,7 @@ Los componentes requeridos para el el módulo de la electrónica del producto y 
 * [C4](#item4)
 * [C5](#item5)
 * [C6](#item6)
-* [C7](#item7)
+* [Interruptor pulsante](#item7)
 * [C8](#item8)
 * [C9](#item9)
 * [C10](#item10)
@@ -113,9 +113,20 @@ Modelo: PIC16F1717
 
 ---
 <a name="item7"></a>
-## S
+## Interruptor pulsante 
 
-<img src="" alt="drawing" width="200"/>
+Fabricante: NKK Switches   
+Modelo: HP0215AFKP2-S   
+   
+Interruptor táctil pulsante, de activación superior por orificio pasante y de funcionalidad apagado-mom, es decir, si no se presiona está en estado apagado o abierto, al presionarse entra en estado de encendido; con otras [características](https://www.digikey.com/es/products/detail/nkk-switches/HP0215AFKP2-S/1242036)  adicionales:    
+* Fuerza de operacion: 160gf
+* Capacidad de contactos según voltaje: 3VA a 28 VCC. 
+* Duración mecánica: 500 000 ciclos.  
+
+<img src="https://media.digikey.com/Photos/NKK%20Switches%20Photos/MFG_HP0215AFKP2-S.jpg" alt="drawing" width="200"/>  
+
+La selección de este interruptor es producto de su alta duración mecánica, lo que hace que sea un producto de larga vida útil y que no requiera de reemplazo a corto o mediano plazo, Así como su precio asequible. 
+
 [Subir](#top)        
 
 
@@ -205,19 +216,7 @@ Sensor de temperatura analógico, circuito integrado de 8 pines, de característ
 
 
 ---
-## Interruptor pulsante 
-
-Fabricante: NKK Switches   
-Modelo: HP0215AFKP2-S   
-   
-Interruptor táctil pulsante, de activación superior por orificio pasante y de funcionalidad apagado-mom, es decir, si no se presiona está en estado apagado o abierto, al presionarse entra en estado de encendido; con otras características adicionales: [4]   
-* Fuerza de operacion: 160gf
-* Capacidad de contactos según voltaje: 3VA a 28 VCC. 
-* Duración mecánica: 500 000 ciclos.  
-
-<img src="https://media.digikey.com/Photos/NKK%20Switches%20Photos/MFG_HP0215AFKP2-S.jpg" alt="drawing" width="200"/>  
-
-La selección de este interruptor es producto de su alta duración mecánica, lo que hace que sea un producto de larga vida útil y que no requiera de reemplazo a corto o mediano plazo, Así como su precio asequible. 
+## 
 
 --- 
 ## Interruptor ON/OFF
@@ -237,6 +236,6 @@ Se seleccionó este interruptor debido a la duración mecánica y eléctrica que
 
 ---------------------
 [] [Sensor de temperatura - LM35DMX](https://www.digikey.es/product-detail/en/texas-instruments/LM35DMX-NOPB/LM35DMX-NOPBTR-ND/334900)    
-[] [Interruptor pulsante HP0215AFKP2-S - Digi-Key Electronics](https://www.digikey.com/es/products/detail/nkk-switches/HP0215AFKP2-S/1242036)    
+
    
   
