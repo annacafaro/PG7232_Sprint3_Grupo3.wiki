@@ -52,7 +52,8 @@ Figura 2: Circuito de detección de las bandas de frencuencia.
  
 Se requiere de la implementación de una etapa de protección del sistema por sobrecalentamiento, de esta manera, se desarrolló un circuito de protección de temperatura. Se compone por la detección de los cambios de temperatura por el termistor NTC de 20 kOhms, como se muestra en la Fig. 3.
 
-<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_protec_temp.png" alt="drawing" width="500"/>         
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_protec_temp.png" alt="drawing" width="500"/> 
+        
 Figura 3: Circuito de protección de temperatura.
  
 [Subir](#top)
@@ -63,7 +64,8 @@ Figura 3: Circuito de protección de temperatura.
  
 Los circuitos de protección de temperatura y de detección de frecuencias requieren de una alimentación de 5 V y 9 V, repectivamente. Además, considerando  que la alimentación del sistema es de 110 V/60 HZ AC, es necesario adaptar la corriente de entrada al sistema y regular los voltajes de alimentación para cada etapa; por lo que, se implementó el circuito mostrado en la Fig. 4. 
 
-<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_regulador.png" alt="drawing" width="800"/>      
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_regulador.png" alt="drawing" width="800"/>     
+ 
 Figura 4: Circuito de regulación de voltaje.
  
 [Subir](#top)
