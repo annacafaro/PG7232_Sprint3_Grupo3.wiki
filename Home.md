@@ -24,7 +24,7 @@ En la Fig. 2, se muestra el diseño completo del circuito electrónico para el p
     
 Figura 2: Diseño del circuito completo en Proteus. 
 
-
+---
 Volver al [ReadMe](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/README.md)
 
 
