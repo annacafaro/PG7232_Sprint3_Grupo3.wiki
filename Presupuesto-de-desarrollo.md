@@ -1,1 +1,20 @@
-.
+
+### Referencias
+
+* [PIC16F1717](https://www.microchip.com/wwwproducts/en/PIC16F1717)      
+* [Resistencia 100 Ohms](https://www.digikey.com/es/products/detail/yageo/CFR-25JR-52-100R/11950)     
+* [Resistencia 270 Ohms](https://www.digikey.com/es/products/detail/nte-electronics-inc/2W127/11643692)     
+* [Resistencia 1 kOhms](https://www.digikey.com/es/products/detail/stackpole-electronics-inc/CF14JT1K00/1741314)       
+* [Resistencia 10 kOhms](https://www.digikey.com/es/products/detail/yageo/CFR-25JR-52-10K/11998)       
+* [Resistencia 1 MOhms](https://www.digikey.com/es/products/detail/stackpole-electronics-inc/CF14JT1M00/1741316)       
+* [Capacitor 50 pF]()     
+* [Capacitor 150 pF](https://www.digikey.com/es/products/detail/tdk-corporation/FG18C0G1H151JNT00/7326694)       
+* [Capacitor 10.000 pF](https://www.digikey.com/es/products/detail/tdk-corporation/FG28X7R1H103KNT00/7326854)       
+* [Led 10mm](https://www.digikey.com/es/products/detail/kingbright/WP813GD/3084264)       
+* [BJT BC547](https://www.digikey.com/es/products/detail/fairchild-semiconductor/BC547BBU/13447486)       
+* [Switch Pulsante](https://www.digikey.com/es/products/detail/nkk-switches/HP0215AFKP2-S/1242036)       
+* []()       
+* []()       
+* []()       
+* []()       
+* []() 
