@@ -1,6 +1,6 @@
 ## Descripción del producto
 
-El Lighting Dancer es un sistema de iluminación LEDs basado en NeoPíxels RGB dispuestos en tres (3) tubos, uno para cada color, como se muestra en la Fig. 1. 
+El Lighting Dancer es un sistema de iluminación LEDs basado en NeoPíxels RGB dispuestos en tres (3) tubos, uno para cada color, como se muestra en la Fig. 1; que se iluminan con el objetivo de ambientar encuentros sociales y fiestas. 
 
 <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/leds.PNG" alt="drawing" width="400"/>                                  
        
