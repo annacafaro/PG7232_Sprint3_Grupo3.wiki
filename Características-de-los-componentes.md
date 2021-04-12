@@ -63,7 +63,7 @@ Modelo: PIC16F1717
 
 <img src="https://www.microchip.com/_images/products/medium/601a865f81532dea0773f35c681d1814.png" alt="drawing" width="200"/>     
 
-Para el proyecto desarrollado se requirió del uso del 18.9% del espacio de la memoria y el tamaño del código es deñ 10.9% del disponible. 
+Para el proyecto desarrollado se requirió del uso del 18.9% del espacio de la memoria y el tamaño del código es deñ 10.9% del disponible. Además, es importante considerar la relación costo-pines no utilizados, en este caso, se seleccionó este microcontrolador debido a que dispone de la suficiente cantidad de pines con conversores Analógico-Digital, lo que permitió el desarrollo del producto con la cantidad de puertos y canales necesarios para adquirir toda la data.
 
 
 [Subir](#top)        
