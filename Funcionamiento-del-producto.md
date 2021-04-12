@@ -14,7 +14,7 @@ Para el desarrollo del Lighting Dancer se implementaron distintos módulos o eta
  
 Esta etapa consta de la implementación de una máquina de estados para alternar todas las posibilidades de control de la iluminación de los NeoPíxeles, que se seleccionan mediante un botón pulsante y para indicar la modalidad se procede al encendido de LEDs de 10mm, simbolizando en binario el número del estado correspondiente, como se muestra en la Fig. 1.
 
-<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_feedback.PNG" alt="drawing" width="450"/> <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/estados_feedback.png" alt="drawing" width="450"/>
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_feedback.PNG" alt="drawing" width="500"/> <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/estados_feedback.png" alt="drawing" width="500"/>
 
 Figura 1: Circuito y estados de Feedback
 
@@ -28,19 +28,25 @@ Los estados de iluminación de los LEDs NeoPíxeles son:
 * __Estado 6__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido altas, para 2k a 16k Hz.
 * __Estado 7__: La iluminación de los LEDs debende del control basado en el protocolo DMX. 
 
-
- 
 [Subir](#top)
  
+
 <a name="item2"></a>
 ### Módulo de detección de frecuencias
  
-.
+Con el objetivo de que los NeoPíxeles se enciendan y se apaguen al ritmo de la música es necesario diseñar una etapa de filtrado de la señal de audio, para ello se desarrolló un circuito analógico de tres etapas independientes que permiten detectar una frecuencia de cada banda (bajas, medias, altas). A partir de la siguiente ecuación, por convención de diseño se determinó el valor de los capacitores requeridos para cada uno de los circuitos en función de la frecuencia deseada. 
+
+f = 1/(2&pi;RC) -> C = 1/(2&pi;Rf)
+
+Las frecuencias seleccionadas fueron: 16 Hz para la banda de frecuencias bajas, 1 kHz para la banda de frecuencias medias y 3 kHz para la banda de frecuencias altas. Así, se obtuvieron los valores de los capacitores necesarios y se buscó el valor comercial más cercano para la implementación en la simulación, siendo: 10.000 pF, 150 pF y 50 pF, respectivamente. 
 
 <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_deteccion_frec.PNG" alt="drawing" width="800"/>
+
+Figura 2: Circuito de detección de las bandas de frencuencia. 
  
 [Subir](#top)
  
+
 <a name="item3"></a>
 ### Módulo de protección de temperatura
  
@@ -49,6 +55,7 @@ Los estados de iluminación de los LEDs NeoPíxeles son:
 <img src="" alt="drawing" width="200"/>
  
 [Subir](#top)
+
  
 <a name="item4"></a>
 ### Etapa de Feedback por consola
