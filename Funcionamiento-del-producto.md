@@ -14,8 +14,7 @@ Para el desarrollo del Lighting Dancer se implementaron distintos módulos o eta
  
 Esta etapa consta de la implementación de una máquina de estados para alternar todas las posibilidades de control de la iluminación de los NeoPíxeles, que se seleccionan mediante un botón pulsante y para indicar la modalidad se procede al encendido de LEDs de 10mm, simbolizando en binario el número del estado correspondiente, como se muestra en la Fig. 1.
 
-<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_feedback.PNG" alt="drawing" width="450"/>
-<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/estados_feedback.png" alt="drawing" width="450"/>
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_feedback.PNG" alt="drawing" width="450"/> <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/estados_feedback.png" alt="drawing" width="450"/>
 
 Figura 1: Circuito y estados de Feedback
 
