@@ -1,1 +1,16 @@
-Welcome to the PG7232_Sprint3_Grupo3 wiki!
+El Lighting Dancer es un sistema de iluminación LEDs basado en NeoPíxels RGB dispuestos en tres (3) tubos, uno para cada color, como se muestra en la Fig. 1. 
+
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/leds.PNG" alt="drawing" width="400"/>                                  
+       
+Figura 1: Tubos de Ilumicacón LED del producto.                               
+
+Este dispositivo se alimenta con 110V/60Hz AC, siendo capaz de iluminar los LEDs bajo diversas modalidades gracias a un método sencillo de control por botón pulsante y se indica al usuario el estado de la modalidad mediante el encendido de LEDs comunes; cuyas opciones de control incluye: 
+
+* Color fijo
+* Cambio de color lento
+* Cambio de color rápido
+* Control basado en sonido para todas las frecuencias
+* Control basado en sonido para frecuencias bajas
+* Control basado en sonido para frecuencias medias
+* Control basado en sonido para frecuencias altas
+* Control DMX (*en desarrollo*)
