@@ -7,7 +7,6 @@ Los componentes requeridos para el el módulo de la electrónica del producto y 
 * [MOSFET](#item4)
 * [Termistor NTC](#item5)
 * [Regulador 7805](#item6)
-* [Placa PCB](#item7)
 * [Adaptador de corriente AC/DC](#item7)
 
 ---
@@ -64,7 +63,8 @@ Modelo: PIC16F1717
 
 <img src="https://www.microchip.com/_images/products/medium/601a865f81532dea0773f35c681d1814.png" alt="drawing" width="200"/>
 
-[detallar el tamaño del codigo, espacio en memoria utilizado]
+Para el proyecto desarrollado se requirió del uso del 18.9% del espacio de la memoria y el tamaño del código es deñ 10.9% del disponible. 
+
 
 [Subir](#top)        
 
