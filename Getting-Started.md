@@ -34,3 +34,6 @@ Para utilizar el código fuente y el circuito electrónico fuente basta con clon
 <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/pin_manager.png" alt="drawing" width="800"/> 
 
 [Subir](#top)
+
+---
+Volver al [ReadMe](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/README.md)
