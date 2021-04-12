@@ -105,6 +105,9 @@ Transistor de tipo FET de dos canales P (doble) de [características](https://ww
 
 
 <img src="https://media.digikey.com/Photos/Rochester/MFG_SI3443DV.jpg" alt="drawing" width="200"/>         
+
+
+
 [Subir](#top)        
 
 
@@ -122,7 +125,10 @@ Sensor de temperatura, tipo termistor NTC, de [características](https://www.dig
 * Temperatura de operación: -40 a 125 ºC.
 * Constante Beta 25/75: 3977K ± 1%
 
-<img src="https://media.digikey.com/Photos/TEWA-Sensors-LLC/TT7-100KC3-3.JPG" alt="drawing" width="250"/>                
+<img src="https://media.digikey.com/Photos/TEWA-Sensors-LLC/TT7-100KC3-3.JPG" alt="drawing" width="250"/>   
+
+
+             
 [Subir](#top)        
 
 
@@ -160,7 +166,12 @@ Se seleccionó esté regulador de voltaje para poder asignar los voltajes requer
 * Entrada: AC 100 – 240 V, 50 – 60 Hz.
 * Salida: 9 V, 1000 mA
 
-<img src="https://www.cablepelado.es/intranet/inventario/imagenes/alimentador-9v-1a.jpg" alt="drawing" width="200"/>            
+<img src="https://www.cablepelado.es/intranet/inventario/imagenes/alimentador-9v-1a.jpg" alt="drawing" width="200"/>     
+
+
+
+
+       
 [Subir](#top)              
     
 
