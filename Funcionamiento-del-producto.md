@@ -69,3 +69,6 @@ Los circuitos de protección de temperatura y de detección de frecuencias requi
 Figura 4: Circuito de regulación de voltaje.
  
 [Subir](#top)
+
+---
+Volver al [ReadMe](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/README.md)
