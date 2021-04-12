@@ -24,11 +24,10 @@ Los estados de iluminación de los LEDs NeoPíxeles son:
 * __Estado 1__: Los LEDs se encienden y apagan de manera intermitente a una velocidad baja.
 * __Estado 2__: Los LEDs se encienden y apagan de manera intermitente a una velocidad alta.
 * __Estado 3__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido, considerando las tres bandas (bajas, medias, altas).
-* __Estado 4__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido bajas. 
-* __Estado 5__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido medias.  
-* __Estado 6__:  L*
- __Estado 7__: 
-* __Estado 8__: La iluminación de los LEDs debende del control basado en el protocolo DMX. 
+* __Estado 4__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido bajas, para 16 a 256 Hz. 
+* __Estado 5__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido medias, para 256 a 2k Hz.  
+* __Estado 6__: Los LEDs se encienden y se apagan mediante el control basado en las frecuencias del sonido altas, para 2k a 16k Hz.
+* __Estado 7__: La iluminación de los LEDs debende del control basado en el protocolo DMX. 
 
 
  
