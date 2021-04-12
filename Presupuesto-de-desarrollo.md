@@ -1,4 +1,14 @@
+Se estipula que para que el producto desarrollado entre en la competencia del mercado el Target Price debe ser menor a $579.99 (USD), considerando un 50% para el margen sobre las partes y cubrir gastos de distribución, 20% de costo de los materiales requeridos para la estructura de las lámparas, 10% de costos de producción y/o ensamblaje y 10% de costos del módulo de electrónica.
 
+Considerando la viabilidad y la reducción de costos que ofrece la fabricación masiva, el presupuesto está estipulado para el desarrollo de 10.000 items. Por lo tanto, el análisis de los componentes y su escogencia se basó principalmente en aquellos cuyos costo de compra a partir de 10.000 items fuese más económico que el resto de los componentes de su mismo tipo en el mercado. Además de considerar el consumo de potencia de los componentes para evaluar su impacto en el medio ambiente.
+
+En la siguiente tabla, se muestra la lista de componentes requeridos para el desarrolo, su costo unitario y el costo por componentes por la compra de 10.000 items.
+
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/presupuesto.PNG" alt="drawing" width="1000"/> 
+
+ALgunos componentes requieren de análisis detallado de sus características para conocer la viabilidad de la implementación en el circuito, en [aquí](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/wiki/Caracter%C3%ADsticas-de-los-componentes) puede leerlas. 
+
+---
 ### Referencias
 
 * [PIC16F1717](https://www.microchip.com/wwwproducts/en/PIC16F1717)      
