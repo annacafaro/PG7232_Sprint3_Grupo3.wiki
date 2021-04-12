@@ -7,7 +7,7 @@
 * [Resistencia 1 kOhms](https://www.digikey.com/es/products/detail/stackpole-electronics-inc/CF14JT1K00/1741314)       
 * [Resistencia 10 kOhms](https://www.digikey.com/es/products/detail/yageo/CFR-25JR-52-10K/11998)       
 * [Resistencia 1 MOhms](https://www.digikey.com/es/products/detail/stackpole-electronics-inc/CF14JT1M00/1741316)       
-* [Capacitor 50 pF]()     
+* [Capacitor 50 pF](https://www.digikey.com/es/products/detail/nte-electronics-inc/90050/11650756)     
 * [Capacitor 150 pF](https://www.digikey.com/es/products/detail/tdk-corporation/FG18C0G1H151JNT00/7326694)       
 * [Capacitor 10.000 pF](https://www.digikey.com/es/products/detail/tdk-corporation/FG28X7R1H103KNT00/7326854)       
 * [Led 10mm](https://www.digikey.com/es/products/detail/kingbright/WP813GD/3084264)       
