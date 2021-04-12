@@ -16,3 +16,12 @@ Este dispositivo se alimenta con 110V/60Hz AC, siendo capaz de iluminar los LEDs
 * Control basado en sonido para frecuencias medias
 * Control basado en sonido para frecuencias altas
 * Control DMX (*en desarrollo*)
+
+En la Fig. 2, se muestra el diseño completo del circuito electrónico para el producto diseñado. Sin embargo, es necesario considerar que el archivo en funcionamiento no corresponde al desarrollado [template](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/MusicDancer_with_template.pdsprj) identificado correctamente; se tuvo que proporcionar una versión sin dicho template debido a errores de funcionamiento no identificados. 
+
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_producto.png" alt="drawing" width="1000"/>   
+
+    
+Figura 2: Diseño del circuito completo en Proteus. 
+
+
