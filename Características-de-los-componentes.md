@@ -33,7 +33,7 @@ Los LEDs [WS2812](https://cdn-shop.adafruit.com/datasheets/WS2812.pdf) son de ti
 
 Son LEDs de bajo [costo](https://www.digikey.com/en/products/detail/sparkfun-electronics/COM-16347/11630204?utm_source=FindChips&utm_medium=buyNow), además de un bajo voltaje de conducción, baja potencia y larga vida útil, que lo convierte en un producto de bajo impacto al medio ambiente.  
 
-<img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16347.jpg" alt="drawing" width="200"/>
+<img src="https://media.digikey.com/Photos/Sparkfun%20Elec%20%20Photos/MFG_COM-16347.jpg" alt="drawing" width="200"/>        
 
 [Subir](#top)        
 
@@ -61,7 +61,7 @@ Modelo: PIC16F1717
 * Ambient Temperature Under Bias: -40 a +125 ºC
 * Modo de suspensión: 20nA a 1,80V Typ.
 
-<img src="https://www.microchip.com/_images/products/medium/601a865f81532dea0773f35c681d1814.png" alt="drawing" width="200"/>
+<img src="https://www.microchip.com/_images/products/medium/601a865f81532dea0773f35c681d1814.png" alt="drawing" width="200"/>     
 
 Para el proyecto desarrollado se requirió del uso del 18.9% del espacio de la memoria y el tamaño del código es deñ 10.9% del disponible. 
 
@@ -81,9 +81,9 @@ Interruptor táctil pulsante, de activación superior por orificio pasante y de 
 * Capacidad de contactos según voltaje: 3VA a 28 VCC. 
 * Duración mecánica: 500 000 ciclos.  
 
-<img src="https://media.digikey.com/Photos/NKK%20Switches%20Photos/MFG_HP0215AFKP2-S.jpg" alt="drawing" width="200"/>  
+<img src="https://media.digikey.com/Photos/NKK%20Switches%20Photos/MFG_HP0215AFKP2-S.jpg" alt="drawing" width="200"/>        
 
-La selección de este interruptor es producto de su alta duración mecánica, lo que hace que sea un producto de larga vida útil y que no requiera de reemplazo a corto o mediano plazo, Así como su precio asequible. 
+La selección de este interruptor es producto de su alta duración mecánica, lo que hace que sea un producto de larga vida útil y que no requiera de reemplazo a corto o mediano plazo, Así como su precio asequible.     
 
 [Subir](#top)        
 
@@ -104,7 +104,7 @@ Transistor de tipo FET de dos canales P (doble) de [características](https://ww
 * Temperatura de operación: -55 a 150 ºC.
 
 
-<img src="https://media.digikey.com/Photos/Rochester/MFG_SI3443DV.jpg" alt="drawing" width="200"/>
+<img src="https://media.digikey.com/Photos/Rochester/MFG_SI3443DV.jpg" alt="drawing" width="200"/>         
 [Subir](#top)        
 
 
@@ -122,7 +122,7 @@ Sensor de temperatura, tipo termistor NTC, de [características](https://www.dig
 * Temperatura de operación: -40 a 125 ºC.
 * Constante Beta 25/75: 3977K ± 1%
 
-<img src="https://media.digikey.com/Photos/TEWA-Sensors-LLC/TT7-100KC3-3.JPG" alt="drawing" width="250"/>           
+<img src="https://media.digikey.com/Photos/TEWA-Sensors-LLC/TT7-100KC3-3.JPG" alt="drawing" width="250"/>                
 [Subir](#top)        
 
 
@@ -140,7 +140,7 @@ Regulador de voltaje de [características](https://www.digikey.com/es/products/d
 * Corriente de salida: 1 A.
 * Caída de voltaje máxima: 2V a 1 A (típico).
 
-<img src="https://media.digikey.com/Renders/On%20Semi%20Renders/TO-220-3.jpg" alt="drawing" width="200"/>           
+<img src="https://media.digikey.com/Renders/On%20Semi%20Renders/TO-220-3.jpg" alt="drawing" width="200"/>                
 
 Se seleccionó esté regulador de voltaje para poder asignar los voltajes requeridos para la alimentación del circuito de protección de temperatura (5 V) y el circuito de detección de frecuencias (9 V). 
 
@@ -160,7 +160,7 @@ Se seleccionó esté regulador de voltaje para poder asignar los voltajes requer
 * Entrada: AC 100 – 240 V, 50 – 60 Hz.
 * Salida: 9 V, 1000 mA
 
-<img src="https://www.cablepelado.es/intranet/inventario/imagenes/alimentador-9v-1a.jpg" alt="drawing" width="200"/>
+<img src="https://www.cablepelado.es/intranet/inventario/imagenes/alimentador-9v-1a.jpg" alt="drawing" width="200"/>            
 [Subir](#top)              
     
 
