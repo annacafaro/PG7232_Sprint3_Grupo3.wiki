@@ -177,6 +177,8 @@ Se seleccionó esté regulador de voltaje para poder asignar los voltajes requer
 
 
 
+---
+Volver al [ReadMe](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/README.md)
 
 
 
