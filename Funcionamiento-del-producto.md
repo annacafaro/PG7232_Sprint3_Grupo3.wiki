@@ -6,7 +6,7 @@ Para el desarrollo del Lighting Dancer se implementaron distintos módulos o eta
 * [Módulo de Feedback](#item1)
 * [Módulo de detección de frecuencias](#item2)
 * [Módulo de protección de temperatura](#item3)
-* [Etapa de Feedback por consola](#item4)
+* [Regulador de Voltaje](#item4)
 
 --- 
 <a name="item1"></a>
@@ -38,7 +38,7 @@ Con el objetivo de que los NeoPíxeles se enciendan y se apaguen al ritmo de la 
 
 f = 1/(2&pi;RC) -> C = 1/(2&pi;Rf)
 
-Las frecuencias seleccionadas fueron: 16 Hz para la banda de frecuencias bajas, 1 kHz para la banda de frecuencias medias y 3 kHz para la banda de frecuencias altas. Así, se obtuvieron los valores de los capacitores necesarios y se buscó el valor comercial más cercano para la implementación en la simulación, siendo: 10.000 pF, 150 pF y 50 pF, respectivamente. 
+Las frecuencias seleccionadas fueron: 16 Hz para la banda de frecuencias bajas, 1 kHz para la banda de frecuencias medias y 3 kHz para la banda de frecuencias altas. Así, se obtuvieron los valores de los capacitores necesarios y se buscó el valor comercial más cercano para la implementación en la simulación, siendo: 10.000 pF, 150 pF y 50 pF, respectivamente. Así, de esta manera, el producto posee un selector de frecuencias. 
 
 <img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_deteccion_frec.PNG" alt="drawing" width="800"/>
 
@@ -50,18 +50,20 @@ Figura 2: Circuito de detección de las bandas de frencuencia.
 <a name="item3"></a>
 ### Módulo de protección de temperatura
  
-.
+Se requiere de la implementación de una etapa de protección del sistema por sobrecalentamiento, de esta manera, se desarrolló un circuito de protección de temperatura. Se compone por la detección de los cambios de temperatura por el termistor NTC de 20 kOhms, como se muestra en la Fig. 3.
 
-<img src="" alt="drawing" width="200"/>
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_protec_temp.png" alt="drawing" width="500"/>         
+Figura 3: Circuito de protección de temperatura.
  
 [Subir](#top)
 
  
 <a name="item4"></a>
-### Etapa de Feedback por consola
+### Regulador de Voltaje
  
-.
+Los circuitos de protección de temperatura y de detección de frecuencias requieren de una alimentación de 5 V y 9 V, repectivamente. Además, considerando  que la alimentación del sistema es de 110 V/60 HZ AC, es necesario adaptar la corriente de entrada al sistema y regular los voltajes de alimentación para cada etapa; por lo que, se implementó el circuito mostrado en la Fig. 4. 
 
-<img src="" alt="drawing" width="200"/>
+<img src="https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/images/circuito_regulador.png" alt="drawing" width="800"/>      
+Figura 4: Circuito de regulación de voltaje.
  
 [Subir](#top)
