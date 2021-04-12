@@ -27,4 +27,8 @@ ALgunos componentes requieren de análisis detallado de sus características par
 * [NTC](https://www.digikey.com/es/products/detail/tewa-sensors-llc/TT7-20KC3-1/10264788)
 * [MOSFET](https://www.digikey.com/es/products/detail/infineon-technologies/BSL215PL6327/12118400)       
 * [Regulador 7805](https://www.digikey.com/es/products/detail/on-semiconductor/NCP7805ETG/13466572)       
-* [Adaptador 9V](https://www.cablepelado.es/alimentador-9v-1a-negro?gclid=Cj0KCQjw38-DBhDpARIsADJ3kjlwsJNt6a0-jNpe05F_2NxXRtOGdrKagCgCaM0sm4s0xvT0QWRpx8AaAghjEALw_wcB)       
+* [Adaptador 9V](https://www.cablepelado.es/alimentador-9v-1a-negro?gclid=Cj0KCQjw38-DBhDpARIsADJ3kjlwsJNt6a0-jNpe05F_2NxXRtOGdrKagCgCaM0sm4s0xvT0QWRpx8AaAghjEALw_wcB)      
+
+---
+Volver al [ReadMe](https://github.com/annacafaro/PG7232_Sprint3_Grupo3/blob/main/README.md)
+ 
