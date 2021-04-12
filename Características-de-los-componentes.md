@@ -3,18 +3,12 @@
 Los componentes requeridos para el el módulo de la electrónica del producto y sus respectivas características se detallan a continuación:
 * [NeoPíxels WS2812](#item1)
 * [Microcontrolador PIC16F1717](#item2)
-* [C2](#item2)
-* [C3](#item3)
-* [C4](#item4)
-* [C5](#item5)
-* [C6](#item6)
-* [Interruptor pulsante](#item7)
-* [C8](#item8)
-* [C9](#item9)
-* [C10](#item10)
-* [C11](#item11)
-* [Placa PCB](#item12)
-* [Adaptador de corriente AC/DC](#item13)
+* [Interruptor pulsante](#item3)
+* [MOSFET](#item4)
+* [Termistor NTC](#item5)
+* [Regulador 7805](#item6)
+* [Placa PCB](#item7)
+* [Adaptador de corriente AC/DC](#item7)
 
 ---
 <a name="item1"></a>
@@ -75,44 +69,8 @@ Modelo: PIC16F1717
 [Subir](#top)        
 
 
-
 ---
 <a name="item3"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
----
-<a name="item4"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item5"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item6"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item7"></a>
 ## Interruptor pulsante 
 
 Fabricante: NKK Switches   
@@ -132,64 +90,77 @@ La selección de este interruptor es producto de su alta duración mecánica, lo
 
 
 ---
+<a name="item4"></a>
+## MOSFET
+
+Fabricante: Infineon Technologies
+Modelo: BSL215PL6327 
+
+Transistor de tipo FET de dos canales P (doble) de [características](https://www.digikey.com/es/products/detail/infineon-technologies/BSL215PL6327/12118400):
+* Voltaje de drenaje a fuente (Vdss): 20 V.
+* Corriente de consumo continuo a T=25ºC: 1.5 A.
+* Rds On (máx) @ Id, Vgs: 150mOhm a 1.5 A, 4.5 V.
+* Potencia máxima: 500 mW.
+* Temperatura de operación: -55 a 150 ºC.
+
+
+<img src="https://media.digikey.com/Photos/Rochester/MFG_SI3443DV.jpg" alt="drawing" width="200"/>
+[Subir](#top)        
+
+
+
+---
+<a name="item5"></a>
+## Termistor NTC
+
+Fabricante: TEWA Sensors LLC
+Modelo: TT7-20KC3-1
+
+Sensor de temperatura, tipo termistor NTC, de [características](https://www.digikey.com/es/products/detail/tewa-sensors-llc/TT7-20KC3-1/10264788): 
+* Resistencia a temperatura ambiente (T=25ºC): 20 kOhms.
+* Tolerancia: &plusmn;1%.
+* Temperatura de operación: -40 a 125 ºC.
+* Constante Beta 25/75: 3977K ± 1%
+
+<img src="https://media.digikey.com/Photos/TEWA-Sensors-LLC/TT7-100KC3-3.JPG" alt="drawing" width="250"/>           
+[Subir](#top)        
+
+
+
+---
+<a name="item6"></a>
+## Regulador 7805
+
+Fabricante: ON Semiconductor
+Modelo: NCP7805ETG
+
+Regulador de voltaje de [características](https://www.digikey.com/es/products/detail/on-semiconductor/NCP7805ETG/13466572):
+* Voltaje de entrada máximo: 35 V. 
+* Voltaje de salida: 5 V.
+* Corriente de salida: 1 A.
+* Caída de voltaje máxima: 2V a 1 A (típico).
+
+<img src="https://media.digikey.com/Renders/On%20Semi%20Renders/TO-220-3.jpg" alt="drawing" width="200"/>           
+
+Se seleccionó esté regulador de voltaje para poder asignar los voltajes requeridos para la alimentación del circuito de protección de temperatura (5 V) y el circuito de detección de frecuencias (9 V). 
+
+
+[Subir](#top)          
+       
+
+
+
+---
 <a name="item8"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item9"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item10"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item11"></a>
-## S
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item12"></a>
-## Placa PCB
-
-
-[Placa PCB](https://jlcpcb.com/)     
-
-
-<img src="" alt="drawing" width="200"/>
-[Subir](#top)        
-
-
-
----
-<a name="item13"></a>
 ## Adaptador de corriente AC/DC
+   
 
-Fabricante: KYT   
-Modelo: KYT-805   
+[Adaptador](https://www.cablepelado.es/alimentador-9v-1a-negro?gclid=Cj0KCQjw38-DBhDpARIsADJ3kjlwsJNt6a0-jNpe05F_2NxXRtOGdrKagCgCaM0sm4s0xvT0QWRpx8AaAghjEALw_wcB) de corriente AC-DC:
 
-[Adaptador](https://www.alibaba.com/product-detail/CB-CCC-CE-FCC-KC-Certificated_62322873700.html?spm=a2700.7724857.normal_offer.d_title.639a59a4recUpG) de corriente AC-DC con voltaje de salida de 5V y corriente de salida de 1.5-2A. 
+* Entrada: AC 100 – 240 V, 50 – 60 Hz.
+* Salida: 9 V, 1000 mA
 
-<img src="https://sc04.alicdn.com/kf/H936510f307d746df9bbfa03c4fad8ca6K.jpg" alt="drawing" width="200"/>
+<img src="https://www.cablepelado.es/intranet/inventario/imagenes/alimentador-9v-1a.jpg" alt="drawing" width="200"/>
 [Subir](#top)              
     
 
@@ -199,43 +170,3 @@ Modelo: KYT-805
 
 
 
----
-## Sensor de temperatura 
-
-Fabricante: Texas Instruments   
-Modelo: LM35DMX/NOPB  
-
-Sensor de temperatura analógico, circuito integrado de 8 pines, de características: [3]  
-* Rango de medición de temperatura local: 0 a 100 °C.
-* Resolución: 10 mV/°C.
-* Exactitud: ± 1.5 °C.
-* Voltaje de alimentación: 4 a 30 V. 
-
-<img src="https://media.digikey.com/Renders/Texas%20Instr%20Renders/296;4040047-3;D;8.jpg" alt="drawing" width="200"/>
-
-
-
----
-## 
-
---- 
-## Interruptor ON/OFF
-
-Fabricante: Switch Components    
-Modelo: RF1-1B-DC-2-B-1     
-
-Interruptor de tecla basculante para manejo de modalidades ON/OFF del producto 
-de montaje en panel a presión y de funcionalidad apagado-mom; con características adicionales: [5]
-* Duración mecánica: 10 000 ciclos.
-* Duración eléctrica: 6 000 ciclos. 
-
-<img src="https://media.digikey.com/Photos/Triad-SwitchComp/MFG_RF1-1B-DC-2-B-1.jpg" alt="drawing" width="200"/>
-
-Se seleccionó este interruptor debido a la duración mecánica y eléctrica que ofrece, siendo un producto que no requeriría de reemplazo a corto o mediano plazo; además de ser de bajo costo de adquisición. 
-
-
----------------------
-[] [Sensor de temperatura - LM35DMX](https://www.digikey.es/product-detail/en/texas-instruments/LM35DMX-NOPB/LM35DMX-NOPBTR-ND/334900)    
-
-   
-  
